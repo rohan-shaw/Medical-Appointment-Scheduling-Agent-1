@@ -1,0 +1,44 @@
+{
+  "faqs": [
+    {
+      "category": "Clinic Details",
+      "question": "What is the clinic's location and how do I get directions?",
+      "answer": "Our clinic is located at 123 Health St, Wellness City. You can find detailed directions on the 'Contact Us' page of our website or by searching 'HealthCare Plus Clinic' on Google Maps."
+    },
+    {
+      "category": "Clinic Details",
+      "question": "What are your hours of operation?",
+      "answer": "We are open Monday to Friday from 8:00 AM to 6:00 PM, and on Saturdays from 9:00 AM to 1:00 PM. We are closed on Sundays."
+    },
+    {
+      "category": "Clinic Details",
+      "question": "Is there parking available?",
+      "answer": "Yes, we offer free patient parking in the garage located behind our building. Please bring your parking ticket to the front desk for validation."
+    },
+    {
+      "category": "Insurance & Billing",
+      "question": "What insurance providers do you accept?",
+      "answer": "We accept most major insurance providers, including Blue Cross Blue Shield, Aetna, Cigna, UnitedHealthcare, and Medicare. We also accept self-pay patients."
+    },
+    {
+      "category": "Insurance & Billing",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept cash, credit/debit cards (Visa, MasterCard, Amex), and personal checks. Payment is due at the time of service."
+    },
+    {
+      "category": "Visit Preparation",
+      "question": "What documents do I need for my first visit?",
+      "answer": "For your first visit, please bring a valid photo ID, your insurance card, and a list of any current medications you are taking. New patient forms can be filled out online or in the office."
+    },
+    {
+      "category": "Policies",
+      "question": "What is your cancellation policy?",
+      "answer": "We kindly request that you notify us at least 24 hours in advance if you need to cancel or reschedule your appointment. A fee may be charged for late cancellations or no-shows."
+    },
+    {
+      "category": "Policies",
+      "question": "What is your late arrival policy?",
+      "answer": "If you are running late, please call our office. We will do our best to accommodate you, but patients arriving more than 15 minutes late may be asked to reschedule."
+    }
+  ]
+}

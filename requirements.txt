@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+
+# Google Gemini
+google-genai
+
+# Pinecone Vector DB
+pinecone
+
+pytest
+pytest-mock
